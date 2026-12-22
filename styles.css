@@ -251,7 +251,7 @@ button { font: inherit; }
 .band-clone { }
 
 .js .band-track { overflow: hidden; }
-.js .band-track .band-list { animation: slide 42s linear infinite; }
+.js .band-track .band-list { animation: slide 54s linear infinite; }
 .js .band.is-paused .band-list, .band:hover .band-list, .band:focus-within .band-list { animation-play-state: paused; }
 @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
@@ -399,3 +399,6 @@ button { font: inherit; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .band-track { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
 }
+
+/* Chinese label: use the device's own Simplified Chinese font */
+[lang="zh-Hans"] { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif; letter-spacing: 0; }
