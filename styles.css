@@ -180,7 +180,7 @@ button { font: inherit; }
   padding-bottom: .04em;
 }
 
-.hero-actions { display: flex; flex-wrap: wrap; gap: .9rem; }
+.hero-actions { display: grid; grid-template-columns: minmax(0, max-content); gap: .9rem; }
 .btn {
   display: inline-flex; align-items: center; justify-content: space-between; gap: 1.25rem;
   min-height: 4.25rem;
@@ -251,7 +251,7 @@ button { font: inherit; }
 .band-clone { }
 
 .js .band-track { overflow: hidden; }
-.js .band-track .band-list { animation: slide 54s linear infinite; }
+.js .band-track .band-list { animation: slide 66s linear infinite; }
 .js .band.is-paused .band-list, .band:hover .band-list, .band:focus-within .band-list { animation-play-state: paused; }
 @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
